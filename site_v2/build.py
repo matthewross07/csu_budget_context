@@ -580,6 +580,10 @@ def build_index():
       that. Out-of-state enrollment peaked in fall 2024 and has fallen {pct(-nr_head_drop, 1)} since. Resident
       tuition and state support are too small and grow too slowly to replace it. Each budget year therefore
       opens with a gap before anyone has made a decision.</p>
+      <p>That out-of-state slide is unfolding inside an oversupplied national market: a November 2026 TIAA
+      Institute report covered by <em>Inside Higher Ed</em> estimates U.S. colleges carried roughly
+      {v('tiaa_excess_fte'):.1f} million FTE in excess capacity as of 2023, intensifying competition for the
+      nonresident students CSU relies on (see <a href="csu-2030.html#givens">CSU in 2030</a>). {tag('news')}</p>
     </div>
   </div>
 </section>
@@ -1276,6 +1280,20 @@ def build_2030():
         funding brings about {m(one_pct_state)}. {tag('csu')} {tag('calc')}</p>
       </div>
     </div>
+    <div class="rootbox">
+      <h3>National excess capacity: a two-edged backdrop</h3>
+      <p><strong>The headwind:</strong> A November 2026 TIAA Institute report estimates U.S. colleges carried about
+      {v('tiaa_excess_fte'):.1f} million FTE in excess capacity as of 2023&mdash;roughly half of total
+      enrollment&mdash;driven by declining birth rates, skepticism over degree value, and alternative career
+      pathways. That leaves CSU recruiting out-of-state students in a crowded, discounting-heavy market.
+      <strong>The scale buffer:</strong> The same report's survey found {v('tiaa_prefer_large')}% of
+      prospective students prefer campuses with 10,000 or more students (while colleges under 500 students make
+      up {v('tiaa_small_inst_share')}% of institutions yet enroll only {v('tiaa_small_enroll_share')}% of
+      students and absorb most closures). With roughly {n(r100(sum(HEADCOUNT[2026])))} Resident Instruction
+      students in fall 2026, CSU benefits from scale&mdash;yet the report's warning still applies: treating
+      structural oversupply as a temporary dip invites drift, whereas proactive restructuring and transparent
+      financial planning are the more viable path ({src('ihe_capacity')}). {tag('news')}</p>
+    </div>
     <p>Both scenarios use the same starting gap, the same tuition increases, the same state funding and the same
     inflation. They differ in three things only: how the gap is closed, what happens to pay, and what happens
     to enrollment as a result. The third is the most uncertain and matters the most.</p>
@@ -1390,7 +1408,8 @@ def build_2030():
     <ul class="unknowns">
       <li><strong>Enrollment is the whole question.</strong> The scenarios assume nonresident enrollment keeps
       falling 6% a year under one path and levels off under the other. Both are guesses. The demographic
-      projections say the pool shrinks either way through 2041.</li>
+      projections say the pool shrinks either way through 2041, alongside roughly {v('tiaa_excess_fte'):.1f} million FTE
+      in national excess capacity.</li>
       <li><strong>The arithmetic is simple on purpose.</strong> It carries forward FY27's cost increases and
       the ratio of positions to dollars from FY27's cuts. Real budgets have many more moving parts, and CSU has
       not published its FY28 line items.</li>
@@ -1420,7 +1439,7 @@ def build_2030():
     {m(v('t_res_fy27'))} resident, state funding of {m(v('state_total_fy27'))}, and any new revenue).
     Permanent cuts reduce the payroll base by 60% of their value. Positions are estimated at
     {PER_FTE:.1f} per $1M of permanent cuts, the FY27 ratio. Pay after inflation compounds each year's raise
-    against 3% inflation. Sources for the inputs: {src("bdb", "obs_fy27", "forum_may13", "forum_jan15", "wiche", "cosun_cliff")}.</p>
+    against 3% inflation. Sources for the inputs: {src("bdb", "obs_fy27", "forum_may13", "forum_jan15", "wiche", "cosun_cliff", "ihe_capacity")}.</p>
   </div>
 </section>
 """

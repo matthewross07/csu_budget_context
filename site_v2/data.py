@@ -103,6 +103,10 @@ SOURCES = {
         title="Faculty, students react to Parsons' resignation (Nov. 2026)",
         publisher="The Rocky Mountain Collegian",
         url="https://collegian.com/articles/news/2026/11/category-news-students-faculty-react-to-parsons-resignation-express-concerns-around-transparency-accountability/"),
+    "ihe_capacity": dict(
+        title="Report Urges Colleges to 'Face the Facts' About Excess Capacity (Dec. 1, 2026, covering Nov. 2026 TIAA Institute report)",
+        publisher="Inside Higher Ed",
+        url="https://www.insidehighered.com/news/business/financial-health/2026/12/01/report-urges-colleges-face-facts-about-excess-capacity"),
 }
 
 # id: (value, unit, plain description, source id, locator, kind)
@@ -205,6 +209,10 @@ F.update({
     "wiche_co": (-14, "%", "Projected change in Colorado high school graduates, 2025 to 2041 (65,716 to 56,457)", "cosun_cliff", "citing WICHE projections", "news"),
     "wiche_ca": (-29, "%", "Projected change in California high school graduates, 2023 to 2041", "wiche", "press release, Dec. 11, 2024", "ext"),
     "wiche_il": (-32, "%", "Projected change in Illinois high school graduates, 2023 to 2041", "wiche", "press release, Dec. 11, 2024", "ext"),
+    "tiaa_excess_fte": (8.5, "M FTE", "Estimated U.S. higher-education excess capacity as of 2023 (~half of enrollees; TIAA Institute report)", "ihe_capacity", "paragraph 2, citing TIAA Institute (Nov. 2026)", "news"),
+    "tiaa_prefer_large": (56, "%", "Share of prospective students who prefer colleges with 10,000+ students (TIAA survey)", "ihe_capacity", "paragraph 5, citing TIAA survey", "news"),
+    "tiaa_small_inst_share": (24, "%", "Share of U.S. degree-granting institutions with fewer than 500 students (2021)", "ihe_capacity", "paragraph 5", "news"),
+    "tiaa_small_enroll_share": (1, "%", "Share of U.S. students enrolled at institutions with fewer than 500 students (2021)", "ihe_capacity", "paragraph 5", "news"),
 })
 
 # Scenario assumptions (author's choices, not facts). Years are FY28, FY29, FY30, FY31.
